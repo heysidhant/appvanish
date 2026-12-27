@@ -80,7 +80,7 @@ No ads, no in-app purchases and no subscription. App Vanish is open source under
 
 **Screenshots** (Mac, 2880 × 1800)
 
-Use the files in `dist/app-store-screenshots/`, in numbered order. They show the app with sample data.
+Use the files in `marketing-media/app-store-v2/`, in numbered order. They show the app with made-up apps, and stay out of this repository together with the scripts that make them (`make-captures.sh`, then `make-frames.py`). Made on 27 December 2026 and not uploaded yet: they go in with the next version. The set in the store now is `dist/app-store-screenshots/`.
 
 ## App Privacy
 
