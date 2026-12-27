@@ -12,6 +12,7 @@ struct AppVanishApp: App {
         WindowGroup {
             #if APP_STORE
             LeftoversView(model: model)
+                .modifier(AsksForRating(model: model))
             #else
             ContentView(model: model)
             #endif
@@ -29,6 +30,9 @@ struct AppVanishApp: App {
                 Button("Forget Home Folder Access") {
                     model.forgetAccess()
                 }
+            }
+            CommandGroup(after: .help) {
+                Link("Rate App Vanish…", destination: RatingSchedule.page)
             }
             #else
             CommandGroup(after: .newItem) {

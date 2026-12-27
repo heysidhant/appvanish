@@ -1,10 +1,12 @@
 # Mac App Store submission
 
-Everything needed to submit the App Store edition of App Vanish 1.0.0. Limits in brackets are Apple's.
+The listing for the App Store edition of App Vanish 1.0.2. Version 1.0.1 is in the store. Limits in brackets are Apple's.
+
+To ship an update: raise the build number, upload it, add a new version in App Store Connect, fill in the listing below, test through TestFlight, then submit. 1.0.2 is build 3: `BUILD_NUMBER=3 UPLOAD=1 scripts/make-appstore.sh`.
 
 The App Store edition finds files left by apps that were already deleted. The full uninstaller stays on GitHub and Homebrew, because removing apps needs access the sandbox doesn't allow.
 
-## Checklist
+## First submission
 
 1. Deploy the website, so the privacy policy URL below is live.
 2. In App Store Connect, choose **Apps → + → New App**:
@@ -23,11 +25,11 @@ The App Store edition finds files left by apps that were already deleted. The fu
 
 **Name** [30]
 
-App Vanish
+App Vanish: Leftover Files
 
 **Subtitle** [30]
 
-Clean Deleted App Leftovers
+Clean up after deleted apps
 
 **Promotional text** [170]
 
@@ -35,7 +37,7 @@ Find the files deleted apps left in your Library, and move the ones you choose t
 
 **Keywords** [100]
 
-leftovers,cleaner,cleanup,uninstall,uninstaller,library,caches,preferences,storage,junk,files,remove
+cleaner,cleanup,uninstall,library,cache,preferences,junk,storage,disk,space,remove,trash,orphan
 
 **Description** [4000]
 
@@ -61,6 +63,12 @@ Everything happens on your Mac. There's no account or analytics, and App Vanish 
 
 FREE
 No ads, no in-app purchases and no subscription. App Vanish is open source under the MIT license.
+```
+
+**What's New** [4000]
+
+```text
+Added Rate App Vanish to the Help menu.
 ```
 
 **URLs**
@@ -117,3 +125,4 @@ Use the TestFlight build.
 - [ ] Quit and reopen. It should scan without asking again.
 - [ ] Tick one sample item, move it to Trash, and put it back from the Trash.
 - [ ] Use File → Forget Home Folder Access, and confirm it asks again.
+- [ ] Help → Rate App Vanish… opens the review page. Apple's rating window never appears in TestFlight builds.
